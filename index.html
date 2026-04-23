@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ru" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Дима Уланов — Веб-разработчик и дизайнер | Создание сайтов, лендингов, веб-приложений</title>
+  <meta name="description" content="Дима Уланов — профессиональный веб-разработчик и UI/UX дизайнер. Создаю современные сайты, лендинги и веб-приложения под ключ. Работаю удалённо по всей России." />
+  <meta name="keywords" content="веб-разработчик, создание сайтов, лендинг под ключ, веб-дизайн, UI UX дизайнер, заказать сайт, Дима Уланов, фриланс разработчик, React разработчик, сайт на заказ" />
+  <meta name="author" content="Дима Уланов" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://dimaulanov.ru/" />
+
+  <meta name="geo.region" content="RU" />
+  <meta name="geo.placename" content="Россия" />
+  <meta http-equiv="content-language" content="ru" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dimaulanov.ru/" />
+  <meta property="og:title" content="Дима Уланов — Веб-разработчик | Сайты, лендинги, веб-приложения" />
+  <meta property="og:description" content="Создаю современные, быстрые и красивые сайты под ключ. Работаю удалённо по всей России. Бесплатная консультация." />
+  <meta property="og:image" content="https://dimaulanov.ru/images/og-image.jpg" />
+  <meta property="og:locale" content="ru_RU" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Дима Уланов — Веб-разработчик" />
+  <meta name="twitter:description" content="Создаю современные, быстрые и красивые сайты под ключ. Работаю удалённо по всей России." />
+  <meta name="twitter:image" content="https://dimaulanov.ru/images/og-image.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Дима Уланов",
+    "jobTitle": "Веб-разработчик и UI/UX дизайнер",
+    "description": "Фриланс веб-разработчик и дизайнер. Создаю сайты, лендинги и веб-приложения по всей России.",
+    "url": "https://dimaulanov.ru",
+    "email": "ulanov.dima2008@gmail.com",
+    "sameAs": ["https://t.me/dimaulanov"],
+    "areaServed": {"@type": "Country", "name": "Россия"}
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"Работаешь ли ты с клиентами из других городов?","acceptedAnswer":{"@type":"Answer","text":"Да, работаю полностью удалённо с клиентами из любых городов России и СНГ."}},
+      {"@type":"Question","name":"Делаешь ли ты SEO-оптимизацию?","acceptedAnswer":{"@type":"Answer","text":"Да, все сайты строятся с учётом SEO: семантическая разметка, мета-теги, скорость, адаптивность."}},
+      {"@type":"Question","name":"Делаешь ли ты GEO-оптимизацию?","acceptedAnswer":{"@type":"Answer","text":"Да. Прописываю гео-теги, структурированные данные, создаю контент с локальными ключевыми словами."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Cursor glow -->
+<div class="cursor-glow"></div>
+
+<!-- ── Navbar ──────────────────────────────── -->
+<header>
+  <nav class="glass">
+    <a href="#home" class="nav-logo">
+      <div class="nav-logo-icon">DU</div>
+      <span>Дима Уланов</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#projects">Проекты</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <a href="#contact" class="nav-cta">Связаться</a>
+      <button id="menu-btn" class="nav-mobile-btn" aria-label="Меню">
+        <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" class="nav-mobile-menu glass">
+    <a href="#about">Обо мне</a>
+    <a href="#services">Услуги</a>
+    <a href="#projects">Проекты</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Контакты</a>
+  </div>
+</header>
+
+<!-- ── Hero ───────────────────────────────── -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-blob hero-blob-1"></div>
+  <div class="hero-blob hero-blob-2"></div>
+  <div class="hero-blob hero-blob-3"></div>
+
+  <div class="container hero-grid">
+    <!-- Left: Text -->
+    <div>
+      <div class="hero-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+        Принимаю заказы · Доступен онлайн
+      </div>
+
+      <h1 class="hero-title">
+        Привет, я<br>
+        <span class="text-gradient">Дима Уланов</span> —<br>
+        создаю сайты, которые&nbsp;<span class="hero-underline">работают<svg height="12" viewBox="0 0 200 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 9C50 3 100 3 198 7" stroke="hsl(230,90%,60%)" stroke-width="3" stroke-linecap="round"/></svg></span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Веб-разработчик и дизайнер. Превращаю идеи в современные, быстрые и красивые сайты.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">
+          Обсудить проект
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#projects" class="btn-secondary">
+          Смотреть работы
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">3 года</div>
+          <div class="stat-label">Опыта</div>
+        </div>
+        <div>
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Довольных клиентов</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Photo -->
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-glow"></div>
+      <div class="hero-photo">
+        <div class="hero-avatar">ДУ</div>
+        <p>Здесь будет твоё фото</p>
+        <p class="small">(замени плейсхолдер позже)</p>
+      </div>
+
+      <div class="floating-card floating-card-1">
+        <div class="dot-green"></div>
+        Открыт к работе
+      </div>
+
+      <div class="floating-card floating-card-2">
+        <div class="fc-label">Отвечаю</div>
+        <div class="fc-val">в день обращения</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Marquee ─────────────────────────────── -->
+<section id="marquee-section">
+  <p class="marquee-label">Что я делаю</p>
+  <div class="marquee-wrap">
+    <div class="marquee-fade-l"></div>
+    <div class="marquee-fade-r"></div>
+    <div class="marquee-track">
+      <span>Лендинги</span>
+      <span>Корпоративные сайты</span>
+      <span>Интернет-магазины</span>
+      <span>Веб-приложения</span>
+      <span>UI/UX дизайн</span>
+      <span>Адаптивная вёрстка</span>
+      <span>SEO-оптимизация</span>
+      <span>Быстрая загрузка</span>
+      <span>Гео-оптимизация</span>
+      <!-- duplicate for seamless loop -->
+      <span>Лендинги</span>
+      <span>Корпоративные сайты</span>
+      <span>Интернет-магазины</span>
+      <span>Веб-приложения</span>
+      <span>UI/UX дизайн</span>
+      <span>Адаптивная вёрстка</span>
+      <span>SEO-оптимизация</span>
+      <span>Быстрая загрузка</span>
+      <span>Гео-оптимизация</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── About ───────────────────────────────── -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <p class="about-tag">Обо мне</p>
+        <h2 class="about-title">Дима Уланов — <span class="text-gradient">веб-разработчик</span></h2>
+        <p class="about-text">
+          Меня зовут <strong>Дима Уланов</strong>, мне 17 лет. Программирую с 14, делаю сайты с 15.
+          За это время успел поработать с десятками клиентов — от частных предпринимателей до небольших студий.
+        </p>
+        <p class="about-text">
+          Умею соединять <strong>красивый дизайн</strong> и <strong>чистый код</strong>.
+          Делаю сайты, на которые приятно смотреть и которыми удобно пользоваться.
+        </p>
+      </div>
+
+      <div class="about-card reveal-right">
+        <h3>Почему со мной комфортно работать</h3>
+        <ul class="checklist">
+          <li>
+            <div class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+            Вникаю в задачу, а не просто пишу код
+          </li>
+          <li>
+            <div class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+            Дизайн и разработка в одних руках — быстрее и дешевле
+          </li>
+          <li>
+            <div class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+            На связи каждый день, без долгих ожиданий
+          </li>
+          <li>
+            <div class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+            Сайты грузятся быстро и работают на всех устройствах
+          </li>
+          <li>
+            <div class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+            Всегда в курсе свежих технологий и трендов
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Services ────────────────────────────── -->
+<section id="services">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Что я делаю</p>
+      <h2 class="section-title">Услуги, которые <span class="text-gradient">приносят результат</span></h2>
+      <p class="section-sub">Полный цикл создания сайта — от идеи и дизайна до запуска и поддержки.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal delay-1">
+        <div class="service-card-bg"></div>
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+        </div>
+        <h3>Веб-разработка</h3>
+        <p>Чистый код, современные технологии, лучшие практики. Сайты, которые быстро грузятся и легко масштабируются.</p>
+      </div>
+
+      <div class="service-card reveal delay-2">
+        <div class="service-card-bg"></div>
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+        </div>
+        <h3>UI/UX Дизайн</h3>
+        <p>Создаю интерфейсы, в которых хочется проводить время. Каждая деталь продумана до пикселя.</p>
+      </div>
+
+      <div class="service-card reveal delay-3">
+        <div class="service-card-bg"></div>
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+        </div>
+        <h3>Лендинги</h3>
+        <p>Продающие посадочные страницы, которые конвертируют посетителей в клиентов. От идеи до запуска за неделю.</p>
+      </div>
+
+      <div class="service-card reveal delay-4">
+        <div class="service-card-bg"></div>
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h3>Веб-приложения</h3>
+        <p>Полноценные SPA с авторизацией, базой данных и админ-панелью. От прототипа до продакшена.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Projects ────────────────────────────── -->
+<section id="projects">
+  <div class="container">
+    <div class="projects-header">
+      <div class="left">
+        <p class="section-tag">Избранные работы</p>
+        <h2 class="section-title">Проекты, которыми <span class="text-gradient">горжусь</span></h2>
+      </div>
+      <p class="right">Каждый проект — это история. От первой идеи до запуска. Вот несколько любимых.</p>
+    </div>
+
+    <div class="projects-grid">
+      <a href="#contact" class="project-card reveal">
+        <div class="project-thumb" style="background: linear-gradient(135deg,#dbeafe,#c7d2fe)">
+          <div class="project-letter">S</div>
+          <div class="project-arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Web App</div>
+          <div class="project-title">SaaS Dashboard</div>
+          <p class="project-desc">Аналитическая платформа с реалтайм-графиками и интеграциями.</p>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Supabase</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#contact" class="project-card reveal delay-1">
+        <div class="project-thumb" style="background: linear-gradient(135deg,#ffe4e6,#fef3c7)">
+          <div class="project-letter">E</div>
+          <div class="project-arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Online Store</div>
+          <div class="project-title">E-commerce Brand</div>
+          <p class="project-desc">Магазин одежды с уникальным дизайном и плавными анимациями.</p>
+          <div class="tags">
+            <span class="tag">Next.js</span>
+            <span class="tag">Stripe</span>
+            <span class="tag">Tailwind</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#contact" class="project-card reveal delay-2">
+        <div class="project-thumb" style="background: linear-gradient(135deg,#d1fae5,#cffafe)">
+          <div class="project-letter">S</div>
+          <div class="project-arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Landing</div>
+          <div class="project-title">Studio Portfolio</div>
+          <p class="project-desc">Сайт-визитка для креативной студии с интерактивными секциями.</p>
+          <div class="tags">
+            <span class="tag">GSAP</span>
+            <span class="tag">Three.js</span>
+            <span class="tag">Vite</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#contact" class="project-card reveal delay-3">
+        <div class="project-thumb" style="background: linear-gradient(135deg,#ede9fe,#fae8ff)">
+          <div class="project-letter">A</div>
+          <div class="project-arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Web App</div>
+          <div class="project-title">AI Assistant</div>
+          <p class="project-desc">Чат с искусственным интеллектом и историей переписок.</p>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">OpenAI</span>
+            <span class="tag">Edge Functions</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ─────────────────────────────────── -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Частые вопросы</p>
+      <h2 class="section-title">Всё, что хотите <span class="text-gradient">знать</span></h2>
+      <p class="section-sub">Собрал ответы на самые популярные вопросы о сотрудничестве</p>
+    </div>
+
+    <div class="faq-inner">
+      <div class="faq-list">
+
+        <div class="faq-item reveal">
+          <button class="faq-question">
+            Работаешь ли ты с клиентами из других городов?
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+          </button>
+          <div class="faq-answer">
+            Да, работаю полностью удалённо с клиентами из любых городов России и СНГ. Всё общение — через Telegram, WhatsApp и онлайн-созвоны.
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question">
+            Делаешь ли ты SEO-оптимизацию сайтов?
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+          </button>
+          <div class="faq-answer">
+            Да, все сайты изначально строятся с учётом требований поисковых систем: правильная семантическая разметка, мета-теги, быстрая загрузка, адаптивность под все устройства. По запросу провожу расширенную SEO-настройку.
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question">
+            Делаешь ли ты GEO-оптимизацию?
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+          </button>
+          <div class="faq-answer">
+            Да. GEO-оптимизация — это продвижение сайта в конкретных городах и регионах. Прописываю гео-теги, структурированные данные со списком городов, создаю контент с локальными ключевыми словами. Это помогает сайту появляться в поиске, когда человек ищет услугу в своём городе — даже если исполнитель работает удалённо.
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question">
+            Что входит в создание лендинга?
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+          </button>
+          <div class="faq-answer">
+            Разработка дизайна, вёрстка, настройка анимаций, адаптив под мобильные устройства, базовая SEO-оптимизация, размещение на хостинге и подключение домена. Результат — готовый к работе сайт.
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question">
+            Как проходит работа над проектом?
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+          </button>
+          <div class="faq-answer">
+            Всё просто: 1) Обсуждаем задачу и я делаю оценку, 2) Вы вносите предоплату, 3) Разрабатываю дизайн — согласовываем, 4) Верстаю и программирую, 5) Сдаю проект с правками.
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question">
+            Как связаться для обсуждения проекта?
+            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+          </button>
+          <div class="faq-answer">
+            Напишите в Telegram @dimaulanov или на почту ulanov.dima2008@gmail.com. Отвечаю в день обращения. Первая консультация и оценка проекта — бесплатно.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Geo block -->
+      <div class="geo-block reveal">
+        <div class="geo-block-title">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Работаю по всей России
+        </div>
+        <p>Принимаю заказы удалённо — неважно, где вы находитесь. Работаю по всей России и СНГ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ─────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-inner">
+
+      <p class="contact-tag">Готов начать?</p>
+      <h2 class="contact-title">Давай сделаем<br>что-то крутое вместе</h2>
+      <p class="contact-sub">Расскажи об идее — отвечу в день обращения. Бесплатная консультация и оценка проекта.</p>
+
+      <div class="contact-buttons">
+        <a href="https://t.me/dimaulanov" target="_blank" rel="noopener noreferrer" class="btn-contact-tg">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          Telegram
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="mailto:ulanov.dima2008@gmail.com" class="btn-contact-email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          ulanov.dima2008@gmail.com
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ──────────────────────────────── -->
+<footer>
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> Дима Уланов. Все права защищены.</p>
+    <p>Сделано с любовью к деталям ✦</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
